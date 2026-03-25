@@ -1,11 +1,16 @@
 * Welcome to the LinDnD wiki!*
 
 
-<video>https://www.youtube.com/embed/yVu8Z7llVwo?si=ucYT6vhccPGXAK6N</video>
+Videos:
 
-<video>https://youtu.be/GRp-dCwY0tk?si=8CMioULpHb2PwkIU</video>
+Linux Drag & Drop from Browser Control Panel using html, yad AppImage
+https://www.youtube.com/embed/yVu8Z7llVwo?si=ucYT6vhccPGXAK6N
 
-<video>https://youtu.be/CU_YvhwdltY?si=I1dX7ej7GccPpAPe</video>
+yad GUI AppImage will work on a Linux GTK 3+ desktop system without dependencies.
+https://www.youtube.com/embed/GRp-dCwY0tk?si=4LDxDFvf3o2vtHYv
+
+LinDnD - Linux Drag & Drop Control Xubuntu
+https://www.youtube.com/embed/CU_YvhwdltY?si=xmJLauauNuPbK3Qb
 
 
 
