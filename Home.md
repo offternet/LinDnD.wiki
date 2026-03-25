@@ -1,7 +1,6 @@
 * Welcome to the LinDnD wiki!*
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/yVu8Z7llVwo?si=ucYT6vhccPGXAK6N" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
+https://www.youtube.com/embed/yVu8Z7llVwo?si=ucYT6vhccPGXAK6N
 
 <video>https://youtu.be/GRp-dCwY0tk?si=8CMioULpHb2PwkIU</video>
 
