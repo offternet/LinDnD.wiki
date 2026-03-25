@@ -2,7 +2,6 @@
 
 
 https://www.youtube.com/embed/yVu8Z7llVwo?si=ucYT6vhccPGXAK6N
-[[https://www.youtube.com/embed/yVu8Z7llVwo?si=ucYT6vhccPGXAK6N]]
 
 <video>https://youtu.be/GRp-dCwY0tk?si=8CMioULpHb2PwkIU</video>
 
