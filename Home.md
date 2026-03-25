@@ -1,7 +1,7 @@
 * Welcome to the LinDnD wiki!*
 
 
-Videos:
+Videos Playlist @ Youtube: https://www.youtube.com/watch?v=yVu8Z7llVwo&list=PLuJB3jN6Dd9iBPxF-zOG-eg8Md9wxgrqy
 
 Linux Drag & Drop from Browser Control Panel using html, yad AppImage<br>
 https://www.youtube.com/embed/yVu8Z7llVwo?si=ucYT6vhccPGXAK6N
