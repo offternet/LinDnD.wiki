@@ -1,6 +1,6 @@
 * Welcome to the LinDnD wiki!*
 
-[![Watch the video](https://img.youtube.com/vi/ucYT6vhccPGXAK6N/0.jpg)][!(https://www.youtube.com/watch?v=ucYT6vhccPGXAK6N)]
+[![Watch the video](https://img.youtube.com/vi/ucYT6vhccPGXAK6N/0.jpg)](https://www.youtube.com/watch?v=ucYT6vhccPGXAK6N)
 
 [![Watch the video](https://www.youtube.com/embed/yVu8Z7llVwo?si=ucYT6vhccPGXAK6N)]
 [[https://www.youtube.com/embed/yVu8Z7llVwo?si=ucYT6vhccPGXAK6N]]
